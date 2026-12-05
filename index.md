@@ -45,3 +45,5 @@ If this policy changes, the new version will be published at this address with a
 ## Contact
 
 Questions about privacy: [BacklightVideoGlow@icloud.com](mailto:BacklightVideoGlow@icloud.com)
+
+Help with the app: [Support](support/)
